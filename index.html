@@ -1,0 +1,771 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ورشة اولاد موسي</title>
+
+    <!-- Bootstrap 5 CSS CDN (RTL Version for Arabic support) -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.rtl.min.css"
+      rel="stylesheet"
+    />
+    <!-- Google Fonts: Cairo -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400..700&display=swap"
+      rel="stylesheet"
+    />
+
+    <style>
+      /* Custom Styling & Real Estate Design Palette */
+      body {
+        font-family: "Cairo", sans-serif;
+        color: #2b2b2b;
+        background-color: #ffffff;
+      }
+
+      /* Navbar Customization */
+      .ms-navbar {
+        background-color: #1b4332;
+        border-bottom: 1px solid #ffffff;
+      }
+      .ms-brand {
+        font-weight: 700;
+        color: #ffffff; /* Emerald Green */
+        font-size: 1.4rem;
+        text-decoration: none;
+      }
+      .nav-link {
+        color: #ffffff !important;
+        font-weight: 500;
+        font-size: 0.95rem;
+      }
+      .nav-link:hover {
+        color: red !important;
+      }
+
+      /* Hero Section */
+      .ms-hero {
+        background-color: #f4f7f7;
+        border-radius: 4px;
+        padding: 3rem 2rem;
+      }
+
+      /* Cards Layout */
+      .ms-card {
+        border: 1px solid #e1e1e1;
+        border-radius: 4px;
+        transition:
+          transform 0.2s ease,
+          box-shadow 0.2s ease;
+        background-color: #ffffff;
+      }
+      .ms-card:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 6px 15px rgba(0, 0, 0, 0.08);
+      }
+      .ms-card img {
+        height: 180px;
+        object-fit: cover;
+        border-top-left-radius: 3px;
+        border-top-right-radius: 3px;
+      }
+
+      /* Primary Real Estate Style Button */
+      .btn-ms {
+        background-color: #1b4332;
+        color: #ffffff;
+        font-weight: 500;
+        border-radius: 2px;
+        border: none;
+        padding: 0.5rem 1.25rem;
+        text-decoration: none;
+        display: inline-block;
+      }
+      .btn-ms:hover {
+        background-color: #2d6a4f;
+        color: #ffffff;
+      }
+
+      /* Banner Middle */
+      .ms-banner {
+        background-color: #18231c;
+        color: #ffffff;
+        border-radius: 4px;
+        padding: 3rem 2rem;
+      }
+
+      /* Footer */
+      /* Footer Custom Styling */
+      .ms-footer {
+        background-color: #2d6a4f;
+        border-top: 0;
+        font-size: 0.85rem;
+      }
+
+      .ms-footer h6 {
+        color: #ffffff !important;
+      }
+
+      .ms-footer a {
+        color: #ffffff;
+        text-decoration: none;
+      }
+
+      .ms-footer a:hover {
+        opacity: 0.9;
+      }
+
+      /* تصغير الخط في الفوتر السفلي */
+      .fs-7 {
+        font-size: 0.75rem;
+      }
+      .section-title {
+        background-color: yellow;
+        width: fit-content;
+        margin: 0 auto 1.5rem;
+        padding: 8px 25px;
+        border-radius: 10px;
+        text-align: center;
+        font-weight: bold;
+        font-family: "Noto Nastaliq Urdu", serif;
+        font-optical-sizing: auto;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg ms-navbar py-3 sticky-top">
+      <div class="container">
+        <a
+          class="ms-brand me-4"
+          href="#"
+          style="font-family: &quot;Noto Nastaliq Urdu&quot;, serif"
+          >اولاد موسي للتجيد</a
+        >
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#mainNavbar"
+        >
+          <span class="navbar-toggler-icon" style="color: #ffffff;"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNavbar">
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link" href="#hero">من نحن؟</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#private-events"> قسم الركن</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#corporate-events">قسم الانتريهات</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#corporate-events2">قسم السراير</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#corporate-events3">قسم الكنب</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#corporate-events4">قسم المجلس السعودي</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#mmm">مفاجأه</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#contact">التواصل</a>
+            </li>
+          </ul>
+          <div class="d-flex align-items-center gap-3">
+            <a href="tel:01033403591" class="btn btn-success"> اتصل بنا </a>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+
+    <section id="mmm" class="py-4">
+      <div class="container">
+        <div class="ms-banner">
+          <div class="row align-items-center g-4">
+            <div class="col-md-7">
+              <h1 class="fw-bold mb-3">من نحــــــــــن ؟</h1>
+
+              <p class="text-light opacity-75 mb-4">
+                احنا أولاد موسى، متخصصين في أعمال التنجيد وتجديد , بنقدم تشطيبات
+                مميزة وجودة عالية مع اهتمام بأدق التفاصيل، علشان نرجع لأثاثك
+                شكله وجماله من جديد.
+              </p>
+
+              <a href="tel:01033403591" class="btn btn-success">
+                تواصل مع أولاد موسى
+              </a>
+            </div>
+
+            <div class="col-md-5">
+              <img
+                src="https://imgs.search.brave.com/8mThf96f8hBnft27j0sP84eFDHGkgNmmQW_UfI4dL6I/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9vc2Nh/cmZ1cm5pdHVyLmNv/bS9jZG4vc2hvcC9m/aWxlcy8xXzMxNmRm/NDkxLWVlNWMtNGQx/Ni1hNTFhLWUzMTk5/MWY5NWRlNS53ZWJw/P3Y9MTc3Mjk3Nzkw/NCZ3aWR0aD02MDA"
+                class="img-fluid rounded shadow"
+                alt="أعمال أولاد موسى للتنجيد"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 1: Apartments & Residential Units -->
+    <section id="private-events" class="py-4">
+      <div class="container">
+        <h3 class="section-title">قسم الركن</h3>
+        <div class="row g-4">
+          <!-- Card 1 -->
+          <div class="col-md-6 col-lg-3">
+            <div class="card h-100 ms-card">
+              <img
+                src="https://imgs.search.brave.com/8mThf96f8hBnft27j0sP84eFDHGkgNmmQW_UfI4dL6I/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9vc2Nh/cmZ1cm5pdHVyLmNv/bS9jZG4vc2hvcC9m/aWxlcy8xXzMxNmRm/NDkxLWVlNWMtNGQx/Ni1hNTFhLWUzMTk5/MWY5NWRlNS53ZWJw/P3Y9MTc3Mjk3Nzkw/NCZ3aWR0aD02MDA"
+                class="card-img-top"
+                alt="شقق استوديو"
+              />
+              <div class="card-body d-flex flex-column">
+                <h5 class="fw-bold fs-6">الركنة 1</h5>
+                <p class="card-text text-secondary small flex-grow-1">
+                  ركنات بتصميمات عصرية تجمع بين الأناقة والراحة لتناسب مختلف
+                  أذواق العملاء.
+                </p>
+                <a href="tel:01033403591" class="btn btn-success">للتفاصيل</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="col-md-6 col-lg-3">
+            <div class="card h-100 ms-card">
+              <img
+                src="https://imgs.search.brave.com/e0sdZEMEuIZ47VVEVhHIhMQI-5ke5cN_GVYQAKLx7_k/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9taXJh/dGgtbWFzci5jb20v/d3AtY29udGVudC91/cGxvYWRzLzIwMjUv/MDgvJUQ4JUIxJUQ5/JTgzJUQ5JTg2JUQ4/JUE5LSVEOSU4MyVE/OCVBNyVEOCVBOCVE/OCVBQSVEOSU4OCVE/OSU4NiVEOSU4QSVE/OCVBOTMuanBn"
+                class="card-img-top"
+                alt="شقق عائلية"
+              />
+              <div class="card-body d-flex flex-column">
+                <h5 class="fw-bold fs-6">الركنة 2</h5>
+                <p class="card-text text-secondary small flex-grow-1">
+                  نقدم تنفيذًا دقيقًا وتشطيبات مميزة مع الاهتمام بأدق التفاصيل
+                  في كل قطعة.
+                </p>
+                <a href="tel:01033403591" class="btn btn-success">للتفاصيل</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="col-md-6 col-lg-3">
+            <div class="card h-100 ms-card">
+              <img
+                src="https://imgs.search.brave.com/-5Y6z5uyFB7S6w5EA24LpjJoaCA01gt4XmGE8DBBIk0/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9vc2Nh/cmZ1cm5pdHVyLmNv/bS9jZG4vc2hvcC9m/aWxlcy8xXzdiMzc4/YWNiLTQyN2EtNDBj/MS04Y2UwLTc2MjYw/NDliMDhiZC53ZWJw/P3Y9MTc3Mjk3NTc4/MSZ3aWR0aD02MDA"
+                class="card-img-top"
+                alt="شقق بنتهاوس"
+              />
+              <div class="card-body d-flex flex-column">
+                <h5 class="fw-bold fs-6">الركنة 3</h5>
+                <p class="card-text text-secondary small flex-grow-1">
+                  نستخدم خامات عالية الجودة لضمان المتانة والراحة والحفاظ على
+                  شكل الركنة لأطول فترة ممكنة.
+                </p>
+                <a href="tel:01033403591" class="btn btn-success">للتفاصيل</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 4 -->
+          <div class="col-md-6 col-lg-3">
+            <div class="card h-100 ms-card">
+              <img
+                src="https://imgs.search.brave.com/nW9u6CIgiNrOGmPVtckB4xCax-ZOxHLjv_TzIfN-B10/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9vc2Nh/cmZ1cm5pdHVyLmNv/bS9jZG4vc2hvcC9m/aWxlcy8yXzU2YmY0/YzcxLTIyZjctNDVl/NS1iYWIwLTE3ZWFj/ODlhNDYyYy53ZWJw/P3Y9MTc3Mjk2OTc1/MCZ3aWR0aD02MDA"
+                class="card-img-top"
+                alt="إيجارات صيفية"/>
+              <div class="card-body d-flex flex-column">
+                <h5 class="fw-bold fs-6">الركنة 4</h5>
+                <p class="card-text text-secondary small flex-grow-1">
+                  إمكانية تنفيذ الركنة حسب المساحة والتصميم واللون الذي يناسب
+                  منزلك.
+                </p>
+                <a href="tel:01033403591" class="btn btn-success">للتفاصيل</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: Luxury Villas & Premium Solutions -->
+    <section id="corporate-events2" class="py-4">
+      <div class="container">
+        <h3 class="section-title">قسم الانتريهات</h3>
+        <div class="row g-4">
+          <!-- Card 1 -->
+          <div class="col-md-6 col-lg-3">
+            <div class="card h-100 ms-card">
+              <img
+                src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=600&q=80"
+                class="card-img-top"
+                alt="فيلات بحمام سباحة"
+              />
+              <div class="card-body d-flex flex-column">
+                <h5 class="fw-bold fs-6">الانترية 1</h5>
+                <p class="card-text text-secondary small flex-grow-1">
+                  انتريهات بتصميمات راقية تجمع بين الراحة والأناقة لتناسب مختلف
+                  أنماط المنازل.
+                </p>
+                <a href="tel:01033403591" class="btn btn-success">للتفاصيل</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="col-md-6 col-lg-3">
+            <div class="card h-100 ms-card">
+              <img
+                src="https://imgs.search.brave.com/E1jxyioq2HmZClMQu--oATe0NZ-F26CkNfZo8NCqrQc/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly90YW5q/amVkLmNvbS93cC1j/b250ZW50L3VwbG9h/ZHMvMjAyNi8wNC9X/aGF0c0FwcC1JbWFn/ZS0yMDI2LTA0LTIx/LWF0LTMuNTYuNTgt/UE0uanBlZw"
+                class="card-img-top"
+                alt="فيلات المجمعات السكنية"
+              />
+              <div class="card-body d-flex flex-column">
+                <h5 class="fw-bold fs-6">الانترية 2</h5>
+                <p class="card-text text-secondary small flex-grow-1">
+                  تنفيذ احترافي مع الاهتمام بأدق التفاصيل للحصول على شكل نهائي
+                  مميز.
+                </p>
+                <a href="tel:01033403591" class="btn btn-success">للتفاصيل</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="col-md-6 col-lg-3">
+            <div class="card h-100 ms-card">
+              <img
+                src="https://imgs.search.brave.com/qjhySwHYBF_XwQ2oqwoYRpx4y1-TZ7uxUOyTbvcf4e4/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9hZnJh/bmdpZS5jb20vd3At/Y29udGVudC91cGxv/YWRzLzIwMjMvMTEv/JUQ4JUFBJUQ5JTg2/JUQ4JUFDJUQ5JThB/JUQ4JUFGLSVEOSU4/MyVEOSU4NiVEOCVB/OC0lRDklODUlRDkl/ODglRDklODEtJUQ4/JUIxJUQ5JTg4JUQ4/JUI5JUQ4JUE5LSVE/OCVBQyVEOCVBRiVE/OCVBNy5qcGc"
+                class="card-img-top"
+                alt="فيلات ساحلية"
+              />
+              <div class="card-body d-flex flex-column">
+                <h5 class="fw-bold fs-6">الانترية 3</h5>
+                <p class="card-text text-secondary small flex-grow-1">
+                  خامات عالية الجودة وتشطيبات متقنة تضمن المتانة والراحة في
+                  الاستخدام.
+                </p>
+                <a href="tel:01033403591" class="btn btn-success">للتفاصيل</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 4 -->
+          <div class="col-md-6 col-lg-3">
+            <div class="card h-100 ms-card">
+              <img
+                src="https://imgs.search.brave.com/39-rjzQ94FLWiGpuWXcgCxAoRW4k9p2TGj16dslXyP0/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9hZnJh/bmdpZS5jb20vd3At/Y29udGVudC91cGxv/YWRzLzIwMjMvMTEv/JUQ4JUI1JUQ5JTg4/JUQ4JUIxLSVEOCVB/QSVEOSU4NiVEOCVB/QyVEOSU4QSVEOCVB/Ri0lRDklODMlRDkl/ODYlRDglQTgtJUQ4/JUI1JUQ4JUE3JUQ5/JTg0JUQ5JTg4JUQ5/JTg2LSVEOCVBQyVE/OSU4NSVEOSU4QSVE/OSU4NCVEOCVBOS5q/cGc"
+                class="card-img-top"
+                alt="تاون هاوس"
+              />
+              <div class="card-body d-flex flex-column">
+                <h5 class="fw-bold fs-6">الانترية 4</h5>
+                <p class="card-text text-secondary small flex-grow-1">
+                  إمكانية اختيار التصميم والألوان والخامات بما يتناسب مع ذوقك
+                  ومساحة منزلك.
+                </p>
+                <a href="tel:01033403591" class="btn btn-success">للتفاصيل</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: Luxury Villas & Premium Solutions -->
+    <section id="corporate-events3" class="py-4">
+      <div class="container">
+        <h3 class="section-title">قسم السراير</h3>
+        <div class="row g-4">
+          <!-- Card 1 -->
+          <div class="col-md-6 col-lg-3">
+            <div class="card h-100 ms-card">
+              <img
+                src="https://imgs.search.brave.com/LVglNUwpMejRby2GoCm8pFyhCYfos5t2PGnRHeVDsiw/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9hZnJh/bmdpZS5jb20vd3At/Y29udGVudC91cGxv/YWRzLzIwMjQvMDMv/JUQ4JUE3JUQ4JUI0/JUQ5JTgzJUQ4JUE3/JUQ5JTg0LSVEOCVB/QSVEOSU4NiVEOCVB/QyVEOSU4QSVEOCVB/Ri0lRDglQTclRDkl/ODQlRDglQjMlRDgl/QjElRDklOEElRDgl/QjEtJUQ4JUE3JUQ5/JTg0JUQ4JUFEJUQ4/JUFGJUQ5JThBJUQ4/JUFCJUQ4JUE5LSVE/OCVCMSVEOCVBNyVE/OCVBNiVEOCVCOSVE/OCVBOS0xMDI0eDEw/MjQuanBn"
+                class="card-img-top"
+                alt="فيلات بحمام سباحة"
+              />
+              <div class="card-body d-flex flex-column">
+                <h5 class="fw-bold fs-6">السرير 1</h5>
+                <p class="card-text text-secondary small flex-grow-1">
+                  نقدّم لكم في قسم تنجيد السراير تشكيلة مميزة تجمع بين الأناقة
+                  والراحة في كل تفصيلة.
+                </p>
+                <a href="tel:01033403591" class="btn btn-success">للتفاصيل</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="col-md-6 col-lg-3">
+            <div class="card h-100 ms-card">
+              <img
+                src="https://imgs.search.brave.com/gmVAWwIbYfkf7qQjMXAdsNAtjlxfaQX7inIYH15o9bc/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9hcmth/bmFsbHFhc3IuY29t/L3dwLWNvbnRlbnQv/dXBsb2Fkcy8yMDIy/LzA5LyVEOCVCMyVE/OCVCMSVEOSU4QSVE/OCVCMS0lRDklODYl/RDklODglRDklODUt/Mi0xLTMwMHgzMDAu/d2VicA"
+                class="card-img-top"
+                alt="فيلات المجمعات السكنية"
+              />
+              <div class="card-body d-flex flex-column">
+                <h5 class="fw-bold fs-6">السرير 2</h5>
+                <p class="card-text text-secondary small flex-grow-1">
+                  نهتم بأدق التفاصيل في التنجيد والتشطيب لنضمن لك سريرًا بشكل
+                  أنيق وجودة تدوم طويلًا.
+                </p>
+                <a href="tel:01033403591" class="btn btn-success">للتفاصيل</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="col-md-6 col-lg-3">
+            <div class="card h-100 ms-card">
+              <img
+                src="https://imgs.search.brave.com/NmUFHk86YxKZ74vOX5bRNx96BTVEvXyzEqYvi_oERsM/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9hZnJh/bmdpZS5jb20vd3At/Y29udGVudC91cGxv/YWRzLzIwMjQvMDMv/JUQ4JUE3JUQ4JUFD/JUQ5JTg1JUQ5JTg0/LSVEOCVBNyVEOCVC/NCVEOSU4MyVEOCVB/NyVEOSU4NC0lRDgl/QUElRDklODYlRDgl/QUMlRDklOEElRDgl/QUYtJUQ4JUE3JUQ5/JTg0JUQ4JUIzJUQ4/JUIxJUQ5JThBJUQ4/JUIxLSVEOCVBNyVE/OSU4NCVEOCVBRCVE/OCVBRiVEOSU4QSVE/OCVBQiVEOCVBOS0x/LTEwMjR4OTM4Lmpw/Zw"
+                class="card-img-top"
+                alt="فيلات ساحلية"
+              />
+              <div class="card-body d-flex flex-column">
+                <h5 class="fw-bold fs-6">السرير 3</h5>
+                <p class="card-text text-secondary small flex-grow-1">
+                  اختار القماش والتصميم اللي يناسب ذوقك، وإحنا ننفّذهولك
+                  باحترافية وجودة عالية.
+                </p>
+                <a href="tel:01033403591" class="btn btn-success">للتفاصيل</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 4 -->
+          <div class="col-md-6 col-lg-3">
+            <div class="card h-100 ms-card">
+              <img
+                src="https://imgs.search.brave.com/e16Udp_D9jw5po5aVKCc4VHz_7lO9D6-zoqzUxXZuME/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9hZnJh/bmdpZS5jb20vd3At/Y29udGVudC91cGxv/YWRzLzIwMjQvMDMv/JUQ4JUI1JUQ5JTg4/JUQ4JUIxLSVEOCVC/MyVEOCVCMSVEOCVB/NyVEOSU4QSVEOCVC/MS0lRDglQUElRDkl/ODYlRDglQUMlRDkl/OEElRDglQUYtJUQ5/JTg1JUQ5JTg4JUQ4/JUFGJUQ4JUIxJUQ5/JTg2LmpwZw"
+                class="card-img-top"
+                alt="تاون هاوس"
+              />
+              <div class="card-body d-flex flex-column">
+                <h5 class="fw-bold fs-6">السرير 4</h5>
+                <p class="card-text text-secondary small flex-grow-1">
+                  مع مصنع أولاد موسى، بنحوّل سريرك لقطعة مميزة تضيف لمسة فخامة
+                  وجمال لغرفة نومك.
+                </p>
+                <a href="tel:01033403591" class="btn btn-success">للتفاصيل</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Middle Banner -->
+    <section id="mmm" class="py-4">
+      <div class="container">
+        <div class="ms-banner">
+          <div class="row align-items-center g-4">
+            <div class="col-md-7">
+              <h1 class="fw-bold mb-3">متنســــــــــــاش</h1>
+              <h2 class="fw-bold mb-3">بنقدملك خدمة تنجيد من المنزل</h2>
+
+              <p class="text-light opacity-75 mb-4">
+                اي ان كان مكانك - اتواصل معانا من الزرار اللي تحتك
+              </p>
+
+              <a href="tel:01033403591" class="btn btn-success">
+                تواصل مع أولاد موسى
+              </a>
+            </div>
+
+            <div class="col-md-5">
+              <img
+                src="https://imgs.search.brave.com/8mThf96f8hBnft27j0sP84eFDHGkgNmmQW_UfI4dL6I/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9vc2Nh/cmZ1cm5pdHVyLmNv/bS9jZG4vc2hvcC9m/aWxlcy8xXzMxNmRm/NDkxLWVlNWMtNGQx/Ni1hNTFhLWUzMTk5/MWY5NWRlNS53ZWJw/P3Y9MTc3Mjk3Nzkw/NCZ3aWR0aD02MDA"
+                class="img-fluid rounded shadow"
+                alt="أعمال أولاد موسى للتنجيد"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: Luxury Villas & Premium Solutions -->
+    <section id="corporate-events4" class="py-4">
+      <div class="container">
+        <h3 class="section-title">قسم الكنب</h3>
+        <div class="row g-4">
+          <!-- Card 1 -->
+          <div class="col-md-6 col-lg-3">
+            <div class="card h-100 ms-card">
+              <img
+                src="https://imgs.search.brave.com/VP8kDRys6EXeuSuQiIg4xZ7fw8GMv9iEW3UuOqHSxG8/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9hZnJh/bmdpZS5jb20vd3At/Y29udGVudC91cGxv/YWRzLzIwMjQvMDMv/JUQ4JUFBJUQ5JTg2/JUQ4JUFDJUQ5JThB/JUQ4JUFGLSVEOCVB/NyVEOSU4NCVEOSU4/MyVEOSU4NiVEOCVB/OC0lRDglQTclRDkl/ODQlRDklODIlRDgl/QUYlRDklOEElRDkl/ODUtJUQ4JUI0JUQ5/JThBJUQ5JTgzLSVE/OCVBQyVEOCVBRiVE/OCVBNyVEOSU4Qi0x/MDI0eDc2OC53ZWJw"
+                class="card-img-top"
+                alt="فيلات بحمام سباحة"
+              />
+              <div class="card-body d-flex flex-column">
+                <h5 class="fw-bold fs-6">الكنبة 1</h5>
+                <p class="card-text text-secondary small flex-grow-1">
+                  في قسم تنجيد الكنب بنجمع بين الراحة، الأناقة، وجودة التشطيب في
+                  كل قطعة.
+                </p>
+                <a href="tel:01033403591" class="btn btn-success">للتفاصيل</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="col-md-6 col-lg-3">
+            <div class="card h-100 ms-card">
+              <img
+                src="https://imgs.search.brave.com/H7n0oXSbce1ngv8hlqszt20cLd03KNZiOAjfLEg22TI/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9hZnJh/bmdpZS5jb20vd3At/Y29udGVudC91cGxv/YWRzLzIwMjQvMDMv/JUQ4JUFBJUQ5JTg2/JUQ4JUFDJUQ5JThB/JUQ4JUFGLSVEOCVB/NyVEOSU4NCVEOSU4/MyVEOSU4NiVEOCVB/OC0lRDglQTclRDkl/ODQlRDklODIlRDgl/QUYlRDklOEElRDkl/ODUtJUQ4JUFDJUQ4/JUFGJUQ5JThBJUQ4/JUFGLmpwZw"
+                class="card-img-top"
+                alt="فيلات المجمعات السكنية"
+              />
+              <div class="card-body d-flex flex-column">
+                <h5 class="fw-bold fs-6">الكنبة 2</h5>
+                <p class="card-text text-secondary small flex-grow-1">
+                  بنقدّم تنجيد احترافي بأفضل الخامات والأقمشة مع اهتمام دقيق بكل
+                  تفصيلة.
+                </p>
+                <a href="tel:01033403591" class="btn btn-success">للتفاصيل</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="col-md-6 col-lg-3">
+            <div class="card h-100 ms-card">
+              <img
+                src="https://imgs.search.brave.com/wXOmQqfy_-L7aZVJxsjkmTRCB-t9lCnFrsHqZVGfdSg/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9hZnJh/bmdpZS5jb20vd3At/Y29udGVudC91cGxv/YWRzLzIwMjQvMDMv/JUQ4JUFBJUQ5JTg2/JUQ4JUFDJUQ5JThB/JUQ4JUFGLSVEOCVB/NyVEOSU4NCVEOSU4/MyVEOSU4NiVEOCVB/OC0lRDglQTclRDkl/ODQlRDklODIlRDgl/QUYlRDklOEElRDkl/ODUtJUQ4JUI0JUQ5/JThBJUQ5JTgzLSVE/OCVBQyVEOCVBRiVE/OCVBNy0xMDI0eDc1/Ny5qcGc"
+                class="card-img-top"
+                alt="فيلات ساحلية"
+              />
+              <div class="card-body d-flex flex-column">
+                <h5 class="fw-bold fs-6">الكنبة 3</h5>
+                <p class="card-text text-secondary small flex-grow-1">
+                  اختار التصميم واللون اللي يناسب ذوقك، وإحنا ننفذهولك بشكل يليق
+                  ببيتك.
+                </p>
+                <a href="tel:01033403591" class="btn btn-success">للتفاصيل</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 4 -->
+          <div class="col-md-6 col-lg-3">
+            <div class="card h-100 ms-card">
+              <img
+                src="https://imgs.search.brave.com/K3ao32cRVzzPhpH60WGegBXWLdfGULGK20UvIdd8oqA/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9hZnJh/bmdpZS5jb20vd3At/Y29udGVudC91cGxv/YWRzLzIwMjQvMDMv/JUQ4JUFBJUQ5JTg2/JUQ4JUFDJUQ5JThB/JUQ4JUFGLSVEOCVB/NyVEOSU4NCVEOSU4/MyVEOSU4NiVEOCVB/OC0lRDglQTclRDkl/ODQlRDklODIlRDgl/QUYlRDklOEElRDkl/ODUtJUQ4JUIxJUQ4/JUE3JUQ4JUE2JUQ4/JUI5JUQ4JUE5Lmpw/Zw"
+                class="card-img-top"
+                alt="تاون هاوس"
+              />
+              <div class="card-body d-flex flex-column">
+                <h5 class="fw-bold fs-6">الكنبة 4</h5>
+                <p class="card-text text-secondary small flex-grow-1">
+                  مع مصنع أولاد موسى، كنبك مش مجرد قطعة أثاث، دي لمسة فخامة
+                  وراحة تدوم.
+                </p>
+                <a href="tel:01033403591" class="btn btn-success">للتفاصيل</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Section 5: Luxury Villas & Premium Solutions -->
+    <section id="corporate-events5" class="py-4">
+      <div class="container">
+        <h3 class="section-title">قسم المجلس السعودي</h3>
+        <div class="row g-4">
+          <!-- Card 1 -->
+          <div class="col-md-6 col-lg-3">
+            <div class="card h-100 ms-card">
+              <img
+                src="https://imgs.search.brave.com/Ga4dIO5zitHIvum4VIMCg00WRpOhJDRQHaQH_klklCk/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9hbG1v/bmVpci5jb20vd3At/Y29udGVudC91cGxv/YWRzLzIwMjQvMTIv/JUQ4JUFBJUQ5JTgx/JUQ4JUI1JUQ5JThB/JUQ5JTg0LSVEOSU4/OCVEOCVBQSVEOSU4/NiVEOCVBQyVEOSU4/QSVEOCVBRi0lRDkl/ODMlRDklODYlRDgl/QTgtJUQ4JUE4JUQ4/JUE3JUQ5JTg0JUQ4/JUIxJUQ5JThBJUQ4/JUE3JUQ4JUI2Lmpw/Zw"
+                class="card-img-top"
+                alt="فيلات بحمام سباحة"
+              />
+              <div class="card-body d-flex flex-column">
+                <h5 class="fw-bold fs-6">المجلس 1</h5>
+                <p class="card-text text-secondary small flex-grow-1">
+                  نقدّم في قسم تنجيد المجالس السعودية تشطيبات فاخرة تجمع بين
+                  الأصالة والراحة والأناقة.
+                </p>
+                <a href="tel:01033403591" class="btn btn-success">للتفاصيل</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="col-md-6 col-lg-3">
+            <div class="card h-100 ms-card">
+              <img
+                src="https://imgs.search.brave.com/JRveXwkajK0Fm1WeDeXzvtearari4a4OGWzRCDLBbxI/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9ibG9n/LmJheXV0LnNhL3Vw/bG9hZHMvMjAyNC8w/Ny8lRDklODUlRDgl/QUMlRDklODQlRDgl/QjNfJUQ4JUIxJUQ4/JUFDJUQ4JUE3JUQ5/JTg0XyVEOCVBQSVE/OCVCMSVEOCVBNyVE/OCVBQiVEOSU4QUFS/MjIwNzIwMjQtMTAy/NHg2NDAuanBn"
+                class="card-img-top"
+                alt="فيلات المجمعات السكنية"
+              />
+              <div class="card-body d-flex flex-column">
+                <h5 class="fw-bold fs-6">المجلس 2</h5>
+                <p class="card-text text-secondary small flex-grow-1">
+                  نهتم بكل تفاصيل التنجيد، من اختيار الأقمشة إلى جودة الحشو
+                  والتشطيب النهائي.
+                </p>
+                <a href="tel:01033403591" class="btn btn-success">للتفاصيل</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="col-md-6 col-lg-3">
+            <div class="card h-100 ms-card">
+              <img
+                src="https://imgs.search.brave.com/eCVOxGaLJ8b4wTZ-oz9ZjnneOtwZ-KRsWM9D0vxGduI/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9tZWRp/YS56aWQuc3RvcmUv/Y2RuLWNnaS9pbWFn/ZS93PTgwMCxxPTk1/LGY9d2VicC9odHRw/czovL21lZGlhLnpp/ZC5zdG9yZS90aHVt/YnMvNGEyMmI3MzMt/MzYyMy00ZTUyLWFl/NzQtNzJhNzBlOGM5/NGNmLzg1ZDVlY2I4/LTQ3YjAtNDkzOC04/YWYyLTk0YjgyMzVm/ZDhmYy10aHVtYm5h/aWwtNTAweDUwMC03/MC5qcGc"
+                class="card-img-top"
+                alt="فيلات ساحلية"
+              />
+              <div class="card-body d-flex flex-column">
+                <h5 class="fw-bold fs-6">المجلس 3</h5>
+                <p class="card-text text-secondary small flex-grow-1">
+                  نوفر تصميمات متنوعة تناسب المجالس العصرية والكلاسيكية وتلبي
+                  مختلف الأذواق.
+                </p>
+                <a href="tel:01033403591" class="btn btn-success">للتفاصيل</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 4 -->
+          <div class="col-md-6 col-lg-3">
+            <div class="card h-100 ms-card">
+              <img
+                src="https://imgs.search.brave.com/E1jxyioq2HmZClMQu--oATe0NZ-F26CkNfZo8NCqrQc/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly90YW5q/amVkLmNvbS93cC1j/b250ZW50L3VwbG9h/ZHMvMjAyNi8wNC9X/aGF0c0FwcC1JbWFn/ZS0yMDI2LTA0LTIx/LWF0LTMuNTYuNTgt/UE0uanBlZw"
+                class="card-img-top"
+                alt="تاون هاوس"
+              />
+              <div class="card-body d-flex flex-column">
+                <h5 class="fw-bold fs-6">المجلس 4</h5>
+                <p class="card-text text-secondary small flex-grow-1">
+                  مع مصنع أولاد موسى، خلّي مجلسك يعكس ذوقك ويجمع ضيوفك في أجواء
+                  من الراحة والفخامة.
+                </p>
+                <a href="tel:01033403591" class="btn btn-success">للتفاصيل</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Middle Banner -->
+    <section id="mmm" class="py-4">
+      <div class="container">
+        <div class="ms-banner">
+          <div class="row align-items-center g-4">
+            <div class="col-md-7">
+              <h2 class="fw-bold mb-3">عندك صورة من النت وعايز تنفذها؟</h2>
+
+              <p class="text-light opacity-75 mb-4">
+                ابعتلنا الصورة وإحنا هنساعدك تنفذها بأعلى جودة وبالشكل اللي
+                يناسب ذوقك.
+              </p>
+
+              <a href="tel:01033403591" class="btn btn-success">
+                تواصل مع أولاد موسى
+              </a>
+            </div>
+
+            <div class="col-md-5">
+              <img
+                src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=800&q=80"
+                class="img-fluid rounded shadow"
+                alt="أعمال أولاد موسى للتنجيد"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="ms-footer mt-3 py-3 text-center text-md-end">
+      <div class="container">
+        <div class="row g-3 justify-content-center align-items-center">
+          <!-- العنوان -->
+          <div class="col-12 col-md-5">
+            <h6 class="fw-bold text-white mb-2 fs-6" style="text-align: center">
+              العنوان
+            </h6>
+            <p class="mb-1 text-white-50 small" style="text-align: center">
+              محافظة سوهاج - مركز طما
+            </p>
+            <p class="mb-0 text-white-50 small" style="text-align: center">
+              المنشية شارع العاملين أمام معرض الكرم بجوار شركة الشحن
+            </p>
+          </div>
+
+          <!-- للتواصل -->
+          <div class="col-12 col-md-5 text-center text-md-start">
+            <h6 class="fw-bold text-white mb-2 fs-6" style="text-align: center">
+              للتواصل
+            </h6>
+            <div
+              class="d-flex flex-column flex-sm-row gap-2 justify-content-center justify-content-md-end"
+            >
+              <a
+                href="tel:01273462169"
+                class="btn btn-sm btn-success px-3 py-1 rounded-pill text-white"
+              >
+                <i class="bi bi-telephone-fill me-1"></i> روماني موسى:
+                01033403591
+              </a>
+              <a
+                href="tel:01033403591"
+                class="btn btn-sm btn-success px-3 py-1 rounded-pill text-white"
+              >
+                <i class="bi bi-telephone-fill me-1"></i> ميلاد موسى:
+                01273462169
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Developer & Rights Footer -->
+        <div
+          class="border-top border-secondary mt-3 pt-2 text-center text-white-50 fs-7"
+        >
+          <div
+            class="d-flex flex-wrap justify-content-center align-items-center gap-2 mb-1"
+          >
+            <span
+              >تصميم وتطوير:
+              <strong class="text-white">Mina Samaan</strong></span
+            >
+            <span>•-</span>
+            <a href="tel:01278226923" class="text-white text-decoration-none">
+              <i class="bi bi-telephone-fill me-1"></i>01278226923
+            </a>
+          </div>
+          <p class="mb-0 small">
+            © 2026 أولاد موسى للتنجيد - جميع الحقوق محفوظة
+          </p>
+        </div>
+      </div>
+    </footer>
+    <!-- Bootstrap 5 JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
